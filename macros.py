@@ -17,10 +17,6 @@ def define_env(env):
     
     @env.macro
     def math_constants():
-        from decimal import Decimal, Context, ROUND_DOWN
-
-        ctx = Context(prec=12, rounding=ROUND_DOWN)
-
         lines = []
 
         for idk in yaml.safe_load(open('yaml files/constants/index.yaml')):
@@ -38,9 +34,9 @@ def define_env(env):
                 else '')
 
             try:
-                digs = str(ctx.create_decimal((pathlib.Path("constant decimals") / f"{idk['name']}.txt").read_text().strip()))
+                digs = (pathlib.Path("constant decimals/10/") / f"{idk['name']}.txt").read_text().rstrip('\n') + '…'
             except Exception as e:
-                digs = str(e)
+                digs = e
             #digs = '<br>'.join(''.join(tup) for tup in batched(idk['decimal'], 120))
             decimal = (
                 f"[{digs}]({idk['oeis']})" 
@@ -51,8 +47,7 @@ def define_env(env):
                 idk['notes']
                 if idk['notes'] is not None
                 else '')
-            
-            
+                        
             lines.append(f"| {name} | {eponyms} | {formula} | {decimal} | {notes} |")
 
         return '\n'.join(lines)

@@ -1,42 +1,44 @@
 # constants
 
-hi me :)
+<!--
+in $\text{mathematics}$, a constant is manipulated symbolically, and we use its exact value. for example, $\mathrm π = 3.141592653589793238462643383279502884197169399375…$
 
-```
---8<-- "py files/generate math constants.py"
-```
-
-in $\text{mathematics}$, we usually manipulate things symbolically, and constants are exact. for example, $\mathrm π = 3.141592653589793238462643383279502884197169399375…$
-
-in `programming`, we usually manipulate things numerically, and constants are approximate. for example `math.pi` in python is <code><span style="color: var(--dm-green)">3.141592653589793</span><span style="color: var(--dm-red)">115997963468544185161590576171875</span></code>
+in `programming`, a constants is manipulated numerically, and we use its approximate value. for example, `math.pi` in python is <code><span style="color: var(--dm-green)">3.141592653589793</span><span style="color: var(--dm-red)">115997963468544185161590576171875</span></code>
 
 <!--we cannot pretend that an approximation is the exact value. this is clear from how $\sin(\mathrm π) = 0$ but `math.sin(math.pi)` in python is <code><span style="color: var(--dm-green)">0.000000000000000</span><span style="color: var(--dm-red)">122464679914735320717376402945839660462569212467758006379625612680683843791484832763671875</span></code> so we store constants as approximations.-->
+<!--
+there are a few differences:
 
-we have **51** constants from [Wikipedia](https://en.wikipedia.org/wiki/List_of_mathematical_constants) and [MathWorld](https://mathworld.wolfram.com/) up to **5050** decimal digits:
+| constant in $\text{mathematics}$ | constant in `programming` | solution |
+| - | - | - |
+| written as single letter | written as identifier |  |
+| value is exact | value is approximate |  |
+-->
+
+we have ≈100 constants up to 1,000,000 digits:
 
 | name | eponyms | formula | decimal | notes |
 | ---- | ------- | ------- | ------- | ----- |
 {{ math_constants() }}
 
-exceptions:
-
-* the [🇳🇴 Viggo Brun](https://no.wikipedia.org/wiki/Viggo_Brun) constant $\href{https://en.wikipedia.org/wiki/Brun%27s_theorem}{\mathrm B_2} := \left.\displaystyle\sum \left(\dfrac 1p + \dfrac 1q\right)\;\right\vert\;\href{https://no.wikipedia.org/wiki/Tvillingprimtall}{\begin{aligned} &p, q \in \mathbb P \\ &p + 2 = q \end{aligned}}$ ≈ [1.902160583104…](https://oeis.org/A065421) is excluded because we do not know enough digits to saturate the precision of the datatypes
+* the [🇳🇴 Viggo Brun](https://no.wikipedia.org/wiki/Viggo_Brun) constant $\href{https://en.wikipedia.org/wiki/Brun%27s_theorem}{\mathrm B_2} := \left.\displaystyle\sum \left(\dfrac{1}{\class{dm-magenta}{p}} + \dfrac{1}{\class{dm-yellow}{q}}\right)\;\right\vert\;\href{https://no.wikipedia.org/wiki/Tvillingprimtall}{\begin{aligned} &\class{dm-magenta}{p}, \class{dm-yellow}{q} \in \mathbb P \\ &\class{dm-magenta}{p} + 2 = \class{dm-yellow}{q} \end{aligned}}$ ≈ [1.902160583104…](https://oeis.org/A065421) is excluded because we do not know enough digits yet.
 <!--* constants like 0, 1, -1, 2, ½ are not stored since their construction is trivial--><!-- i excluded this because its stating the obvious -->
 
 # implementation
 
-the decimal expansion of a constant is stored trunc-rounded to exactly 5050 (5040 for divisibility and github space constraints, 10 for leeway) [significant figures](https://en.wikipedia.org/wiki/Significant_figures) as raw ASCII/UTF-8 text in [scientific notation](https://en.wikipedia.org/wiki/Scientific_notation), by the regex `[+-][1-9].[0-9]{5049}E[+-][0-9]+`
+a datatype approximates a constant $\class{dm-yellow}{c} = \class{dm-cyan}{s} ⋅ 10^{\class{dm-magenta}{e}}$ correctly up to $\class{dm-green}{n}−1$ decimal digits if it rounds both bounds of the interval $\begin{aligned}\lbrack \class{dm-yellow}{c}, \class{dm-yellow}{c} + 10^{\class{dm-magenta}{e}-\class{dm-green}{n}}) \text{ if } \class{dm-cyan}{s} > 0 \\ (\class{dm-yellow}{c} - 10^{\class{dm-magenta}{e}-\class{dm-green}{n}}, \class{dm-yellow}{c}\rbrack \text{ if } \class{dm-cyan}{s} < 0 \end{aligned}$ to the same value. 
 
-a datatype correctly approximates a constant $\class{dm-yellow}{c} = \class{dm-cyan}{s} ⋅ 10^{\class{dm-magenta}{e}}$ if both bounds of the interval $\begin{aligned}\lbrack \class{dm-yellow}{c}, 10^{\class{dm-magenta}{e}-5049} + \class{dm-yellow}{c}) \text{ if } \class{dm-magenta}{s} > 0 \\ (\class{dm-yellow}{c} - 10^{\class{dm-magenta}{e}-5049}, \class{dm-yellow}{c}\rbrack \text{ if } \class{dm-magenta}{s} < 0 \end{aligned}$ round to the same value in that datatype
-
-an implementation should store only pre-compiled constants in a datatype. it should not ship the constants as strings, since a user should interact with constants only as datatype approximations.
+an implementation should not provide a constant as a decimal string, because the count of digits would be arbitrary
 
 you ^^cannot^^ use an approximation get another approximation, like casting a binary64 constant to binary32 because [double rounding error](https://www.exploringbinary.com/double-rounding-errors-in-floating-point-conversions/) can occur
 
-finally, the page for each constant is generated using:
-```python
---8<--  "py files/generate constants files.py"
-```
+# sources
+
+- [Wikipedia](https://en.wikipedia.org/wiki/List_of_mathematical_constants) 
+- [MathWorld](https://mathworld.wolfram.com/)
+- [numberworld](https://www.numberworld.org/constants.html)
+- [FLINT](https://flintlib.org/)
+- [mpmath](https://mpmath.org/)
 
 <!--# constants
 
@@ -105,5 +107,9 @@ constants should not be written in uppercase. if constants should be immutable d
 [IEEE 754]: https://en.wikipedia.org/wiki/IEEE_754
 [τ]: https://en.wikipedia.org/wiki/Tau
 -->
-
+<!--
+```
+--8<-- "py files/generate math constants.py"
+```
+-->
 {{ yaml_source(page) }}

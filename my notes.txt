@@ -1,0 +1,4 @@
+i recently found two new numerical functions: 
+
+logp1mx which is just ln1p(x) - x
+exprel which is just expm1(x) / x

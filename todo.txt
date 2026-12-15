@@ -1,0 +1,12 @@
+- make something that compiles all the constant decimals to smaller sizes
+- design the str, repr, and bits representations for the datatypes
+  bool: either 'false' or 'true'
+  int32: 
+  	str: (0|[+-][0-9]+)
+	repr: (0x0{8}|[+-]0x[0-9a-f]{8})
+	bits: 0x[0-9a-f]{8}
+  binary64:
+  	str: [+-]([qs]nan[0-9]+|inf|[0-9].[0-9]+e(0|[+-][0-9]*))
+	repr: [+-]([qs]nan0x[0-9a-f]{6}|inf|0x[0-9a-f].[0-9a-f]{13}p(0x0{3}|[+-]0x[0-9a-f]{3}))
+	bits: 0x[0-9a-f]{16}
+- finish table for binary32 homepage

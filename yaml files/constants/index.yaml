@@ -4,10 +4,55 @@
     - name: Joseph Liouville
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Joseph_Liouville
-  formula: $\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville#Constante_de_Liouville}{\mathrm L} := \left.\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville}{\displaystyle\sum_{\class{dm-yellow}{k}=1}^{\infty} \dfrac{\class{dm-magenta}{a}_{\class{dm-yellow}{k}}}{\class{dm-cyan}{b}^{\class{dm-yellow}{k}!}}}\;\right\vert\,\begin{alignedat}{2} &\class{dm-magenta}{a}_{\class{dm-yellow}{k}} &&= 1 \\ &\class{dm-cyan}{b} &&= 10 \end{alignedat}$
+  formula: $\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville#Constante_de_Liouville}{\mathrm L} := \left.\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville}{\displaystyle\sum_{\class{dm-magenta}{k}=1}^{\infty} \dfrac{\class{dm-yellow}{a}_{\class{dm-magenta}{k}}}{\class{dm-cyan}{b}^{\class{dm-magenta}{k}!}}}\;\right\vert\,\begin{alignedat}{2} &\class{dm-yellow}{a}_{\class{dm-magenta}{k}} &&= 1 \\ &\class{dm-cyan}{b} &&= 10 \end{alignedat}$
   #formula: $\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville#Constante_de_Liouville}{\mathrm L} := \left.\href{https://fr.wikipedia.org/wiki/Nombre_de_Liouville}{\displaystyle\sum_{k=1}^{\infty} \dfrac{a_k}{b^{k!}}}\;\right\vert\,\begin{alignedat}{2} &a_k &&= 1 \\ &b &&= 10 \end{alignedat}$
   decimal source: "`'0.' + ''.join(str(int(i in {math.factorial(j) for j in range(n)})) for i in range(1, math.factorial(n - 1) + 1))`"
   notes: ✅
+
+- name: heath_brown_moroz
+  oeis: https://oeis.org/A118228
+  eponyms:
+    - name: David Rodney Heath-Brown
+      flags: [🇬🇧]
+      link: https://en.wikipedia.org/wiki/Roger_Heath-Brown
+    - name: Борис Зеликович Мороз
+      flags: [🇷🇺]
+      link: https://www.mathnet.ru/rus/person21416
+  formula: $\href{https://en.wikipedia.org/wiki/Heath-Brown%E2%80%93Moroz_constant}{\mathrm C} := \displaystyle\prod_{\class{dm-magenta}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{\mathbb P}} \left( 1 - \dfrac{1}{\class{dm-magenta}{p}} \right)^7 \left( 1 + \dfrac{7\class{dm-magenta}{p}+1}{\class{dm-magenta}{p}^2} \right)$
+  notes: heath brown has a middle name "roger"
+
+- name: erdos_tenebaum_ford
+  oeis: https://oeis.org/A074738
+  eponyms:
+    - name: Erdős Pál
+      flags: [🇭🇺]
+      link: https://hu.wikipedia.org/wiki/Erd%C5%91s_P%C3%A1l
+    - name: Gérald Tenenbaum
+      flags: [🇫🇷]
+      link: https://fr.wikipedia.org/wiki/G%C3%A9rald_Tenenbaum
+    - name: Kevin Barry Ford
+      flags: [🇺🇸]
+      link: https://en.wikipedia.org/wiki/Kevin_Ford_(mathematician)
+  formula: $\href{https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Tenenbaum%E2%80%93Ford_constant}{\mathrm{\delta}} := 1 - \dfrac{1 + \ln \ln 2}{\ln 2}$
+  notes:
+
+- name: mrb
+  oeis: https://oeis.org/A037077
+  eponyms:
+    - name: Marvin Ray Burns
+      flags: [🇺🇸]
+      link: https://www.marvinrayburns.com/
+  formula: $\href{https://en.wikipedia.org/wiki/MRB_constant}{\displaystyle\limsup_{\class{dm-yellow}{n} \to \infty} \displaystyle\sum_{\class{dm-magenta}{k}=1}^{\class{dm-yellow}{n}} (-1)^{\class{dm-magenta}{k}} \class{dm-magenta}{k}^{/\class{dm-magenta}{k}}}$
+  notes: 
+
+# - name: reymond_2
+#   oeis: https://oeis.org/A062546
+#   eponyms:
+#     - name: David Paul Gustave du Bois-Reymond
+#       flags: [🇩🇪]
+#       link: https://de.wikipedia.org/wiki/Paul_du_Bois-Reymond
+#   formula: $\begin{alignedat}{2}&\mathrm{C}_2 &&= \mathrm{C}_n \mid n = 2 \\ & &&= \tfrac{1}{2} e^2 - 7 \\ \href{https://mathworld.wolfram.com/duBois-ReymondConstants.html}{\mathrm{C}_{\mathbb Z \ni n \ge 2}} := \left\lbrack \displaystyle\int_0^\infty \left\vert \dfrac{\mathrm d}{\mathrm d t} \left( \href{https://de.wikipedia.org/wiki/Sinc-Funktion}{\operatorname{sinc}} t \right)^n \right\vert \right\rbrack - 1 \end{alignedat}$
+#   notes
 
 - name: kepler_bouwkamp
   oeis: https://oeis.org/A085365
@@ -18,7 +63,7 @@
     - name: Christoffel Jacob Bouwkamp
       flags: [🇳🇱]
       link: https://de.wikipedia.org/wiki/Christoffel_Jacob_Bouwkamp
-  formula: $\href{https://en.wikipedia.org/wiki/Kepler%E2%80%93Bouwkamp_constant}{\mathrm K'} := \displaystyle\prod_{\class{dm-yellow}{n}=3}^{\infty} \cos \dfrac{\mathrm{π}}{\class{dm-yellow}{n}}$
+  formula: $\href{https://en.wikipedia.org/wiki/Kepler%E2%80%93Bouwkamp_constant}{\mathrm K'} := \displaystyle\prod_{\class{dm-magenta}{n}=3}^{\infty} \cos \dfrac{\mathrm{π}}{\class{dm-magenta}{n}}$
   notes: ✅
 
 - name: champernowne
@@ -27,7 +72,7 @@
     - name: David Gawen Champernowne
       flags: [🏴󠁧󠁢󠁥󠁮󠁧󠁿]
       link: https://en.wikipedia.org/wiki/D._G._Champernowne
-  formula: <code><a href="https://en.wikipedia.org/wiki/Champernowne_constant">C⏨</a> := '0.' + cat(str(<span style="color:var(--dm-yellow)">i</span>) for <span style="color:var(--dm-yellow)">i</span> ∈ [1..∞))</code>
+  formula: <code><a href="https://en.wikipedia.org/wiki/Champernowne_constant">C⏨</a> := '0.' + cat(str(<span style="color:var(--dm-magenta)">i</span>) for <span style="color:var(--dm-magenta)">i</span> ∈ [1..∞))</code>
   decimal source: "`'0.' + ''.join(str(i) for i in range(1, n))`"
   notes: ✅
 
@@ -40,7 +85,7 @@
     - name: Franciszek Karol Józef Mertens
       flags: [🇵🇱]
       link: https://pl.wikipedia.org/wiki/Franciszek_Mertens
-  formula: $\href{https://de.wikipedia.org/wiki/Meissel-Mertens-Konstante}{\mathrm M} := \displaystyle\lim_{\class{dm-yellow}{n} \to \infty} \left(\displaystyle\sum_{\class{dm-yellow}{n} \ge \class{dm-magenta}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{ℙ}} \dfrac{1}{\class{dm-magenta}{p}} - \ln\ln \class{dm-yellow}{n} \right)$
+  formula: $\href{https://de.wikipedia.org/wiki/Meissel-Mertens-Konstante}{\mathrm M} := \displaystyle\lim_{\class{dm-magenta}{n} \to \infty} \left(\displaystyle\sum_{\class{dm-magenta}{n} \ge \class{dm-yellow}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{ℙ}} \dfrac{1}{\class{dm-yellow}{p}} - \ln\ln \class{dm-magenta}{n} \right)$
   notes: ✅
 
 - name: artin
@@ -49,7 +94,22 @@
     - name: Emil Artin
       flags: [🇩🇪]
       link: https://de.wikipedia.org/wiki/Emil_Artin
-  formula: $\href{https://en.wikipedia.org/wiki/Artin's_conjecture_on_primitive_roots}{\mathrm {C_{Artin}}} := \displaystyle\prod_{\class{dm-yellow}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{\mathbb P}} \left( 1 - \dfrac{1}{\class{dm-yellow}{p}(\class{dm-yellow}{p} - 1)} \right)$
+  formula: $\href{https://en.wikipedia.org/wiki/Artin's_conjecture_on_primitive_roots}{\mathrm {C_{Artin}}} := \displaystyle\prod_{\class{dm-magenta}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{\mathbb P}} \left( 1 - \dfrac{1}{\class{dm-magenta}{p}(\class{dm-magenta}{p} - 1)} \right)$
+  notes: 
+
+- name: prouhet_thue_morse
+  oeis: https://oeis.org/A014571
+  eponyms:
+    - name: Pierre Marie Eugène Prouhet
+      flags: [🇫🇷]
+      link: https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Prouhet
+    - name: Axel Thue
+      flags: [🇳🇴]
+      link: https://no.wikipedia.org/wiki/Axel_Thue_(matematiker)
+    - name: Harold Calvin Marston Morse
+      flags: [🇺🇸]
+      link: https://en.wikipedia.org/wiki/Marston_Morse
+  formula: $\href{https://en.wikipedia.org/wiki/Prouhet%E2%80%93Thue%E2%80%93Morse_constant}{\mathrm {\tau}} = \displaystyle\sum_{\class{dm-magenta}{n}=0}^{\infty} \dfrac{\href{https://en.wikipedia.org/wiki/Thue%E2%80%93Morse_sequence}{t_{\class{dm-magenta}{n}}}}{2^{\class{dm-magenta}{n}+1}}$
   notes: 
 
 - name: lambert_1
@@ -70,7 +130,7 @@
     - name: Lorenzo Mascheroni
       flags: [🇮🇹]
       link: https://it.wikipedia.org/wiki/Lorenzo_Mascheroni
-  formula: $\href{https://en.wikipedia.org/wiki/Euler%27s_constant}{\mathrm γ} := \displaystyle\lim_{\class{dm-yellow}{n} \to \infty} \left(\href{https://en.wikipedia.org/wiki/Harmonic_series_(mathematics)}{\displaystyle\sum_{\class{dm-magenta}{k}=1}^{\infty} \dfrac{1}{\class{dm-magenta}{k}}} - \href{https://en.wikipedia.org/wiki/Natural_logarithm}{\ln} \class{dm-yellow}{n}\right)$
+  formula: $\href{https://en.wikipedia.org/wiki/Euler%27s_constant}{\mathrm γ} := \displaystyle\lim_{\class{dm-magenta}{n} \to \infty} \left(\href{https://en.wikipedia.org/wiki/Harmonic_series_(mathematics)}{\displaystyle\sum_{\class{dm-yellow}{k}=1}^{\infty} \dfrac{1}{\class{dm-yellow}{k}}} - \href{https://en.wikipedia.org/wiki/Natural_logarithm}{\ln} \class{dm-magenta}{n}\right)$
   notes: controversial name
 
 - name: gompertz
@@ -79,7 +139,7 @@
     - name: Benjamin Gompertz
       flags: [🏴󠁧󠁢󠁥󠁮󠁧󠁿]
       link: https://en.wikipedia.org/wiki/Benjamin_Gompertz
-  formula: $\href{https://en.wikipedia.org/wiki/Gompertz_constant}{\mathrm δ} := \left.-\mathrm e\href{https://en.wikipedia.org/wiki/Exponential_integral}{\displaystyle\int_{-\infty}^{\class{dm-yellow}{x}} \dfrac{\mathrm e^{\class{dm-magenta}{t}}}{\class{dm-magenta}{t}} \mathrm d\class{dm-magenta}{t}} \;\right\vert\; \class{dm-yellow}{x} = -1$
+  formula: $\href{https://en.wikipedia.org/wiki/Gompertz_constant}{\mathrm δ} := \left.-\mathrm e\href{https://en.wikipedia.org/wiki/Exponential_integral}{\displaystyle\int_{-\infty}^{\class{dm-magenta}{x}} \dfrac{\mathrm e^{\class{dm-yellow}{t}}}{\class{dm-yellow}{t}} \mathrm d\class{dm-yellow}{t}} \;\right\vert\; \class{dm-magenta}{x} = -1$
   decimal source: "`mpmath.e * mpmath.e1(1)`"
   notes: ✅
 
@@ -89,7 +149,7 @@
     - name: Eugène Cahen
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Cahen
-  formula: $\href{https://fr.wikipedia.org/wiki/Constante_de_Cahen}{\mathrm C} := \displaystyle\sum_{\class{dm-yellow}{i}=0}^{\infty} \dfrac{(-1)^\class{dm-yellow}{i}}{s_{\class{dm-yellow}{i}} - 1}$
+  formula: $\href{https://fr.wikipedia.org/wiki/Constante_de_Cahen}{\mathrm C} := \displaystyle\sum_{\class{dm-magenta}{i}=0}^{\infty} \dfrac{(-1)^\class{dm-magenta}{i}}{s_{\class{dm-magenta}{i}} - 1}$
   notes: ✅
 
 - name: hardy_littlewood
@@ -101,7 +161,7 @@
     - name: John Edensor Littlewood
       flags: [🇬🇧]
       link: https://en.wikipedia.org/wiki/John_Edensor_Littlewood
-  formula: $\href{https://en.wikipedia.org/wiki/Twin_prime#First_Hardy%E2%80%93Littlewood_conjecture}{\mathrm C_2} := \displaystyle\prod_{3 \le \class{dm-yellow}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{\mathbb P}} \left( 1 - \dfrac 1 {(\class{dm-yellow}{p} - 1)^2} \right)$
+  formula: $\href{https://en.wikipedia.org/wiki/Twin_prime#First_Hardy%E2%80%93Littlewood_conjecture}{\mathrm C_2} := \displaystyle\prod_{3 \le \class{dm-magenta}{p} \in \href{https://en.wikipedia.org/wiki/Prime_number}{\mathbb P}} \left( 1 - \dfrac 1 {(\class{dm-magenta}{p} - 1)^2} \right)$
   notes: maybe call this twin prime constant?
 
 - name: laplace
@@ -110,13 +170,13 @@
     - name: Pierre-Simon de Laplace
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Pierre-Simon_de_Laplace
-  formula: $\href{https://fr.wikipedia.org/wiki/Constante_limite_de_Laplace}{\max\limits_{\class{dm-yellow}{x} \in \mathbb R^+} \dfrac{\class{dm-yellow}{x}}{\cosh \class{dm-yellow}{x}}}$
+  formula: $\href{https://fr.wikipedia.org/wiki/Constante_limite_de_Laplace}{\max\limits_{\class{dm-magenta}{x} \in \mathbb R^+} \dfrac{\class{dm-magenta}{x}}{\cosh \class{dm-magenta}{x}}}$
   notes: hmm...
 
 - name: ln_2
   oeis: https://oeis.org/A002162
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Natural_logarithm}{\ln} 2 = \class{dm-yellow}{x} ∈ ℝ \mid \mathrm e^{\class{dm-yellow}{x}} = 2$
+  formula: $\href{https://en.wikipedia.org/wiki/Natural_logarithm}{\ln} 2 = \class{dm-magenta}{x} ∈ ℝ \mid \mathrm e^{\class{dm-magenta}{x}} = 2$
   notes: no special name?
 
 - name: continued_1
@@ -131,14 +191,14 @@
     - name: Dottie
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Nombre_de_Dottie#Historique
-  formula: $\href{https://fr.wikipedia.org/wiki/Nombre_de_Dottie}{\mathrm D} := ι\class{dm-yellow}{x} \in \mathbb R \mid \class{dm-yellow}{x} = \cos \class{dm-yellow}{x}$
+  formula: $\href{https://fr.wikipedia.org/wiki/Nombre_de_Dottie}{\mathrm D} := ι\class{dm-magenta}{x} \in \mathbb R \mid \class{dm-magenta}{x} = \cos \class{dm-magenta}{x}$
   notes: ✅
 
 - name: sophomore_plus
   oeis: https://oeis.org/A083648
   eponyms: []
   #formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\begin{alignedat}{2}&= \displaystyle\int\nolimits_0^1 &&x^x\mathrm dx \\ &= \sum\limits_{n=1}^{\infty} &&\dfrac{(-1)^{n+1}}{n^n} \end{alignedat}}$
-  formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\displaystyle\int\nolimits_0^1 {\class{dm-yellow}{x}}^{\class{dm-yellow}{x}}\mathrm d{\class{dm-yellow}{x}} = \sum\limits_{\class{dm-magenta}{n}=1}^{\infty} \dfrac{(-1)^{\class{dm-magenta}{n}+1}}{\class{dm-magenta}{n}^{\class{dm-magenta}{n}}}}$
+  formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\displaystyle\int\nolimits_0^1 {\class{dm-magenta}{x}}^{\class{dm-magenta}{x}}\mathrm d{\class{dm-magenta}{x}} = \sum\limits_{\class{dm-yellow}{n}=1}^{\infty} \dfrac{(-1)^{\class{dm-yellow}{n}+1}}{\class{dm-yellow}{n}^{\class{dm-yellow}{n}}}}$
   notes: names never settled so im winging some
 
 - name: gauss
@@ -156,13 +216,13 @@
     - name: Eugène Charles Catalan
       flags: [🇫🇷, 🇧🇪]
       link: https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Charles_Catalan
-  formula: $\href{https://fr.wikipedia.org/wiki/Constante_de_Catalan}{\mathrm G} := \left.\href{https://de.wikipedia.org/wiki/Dirichletsche_Betafunktion}{\displaystyle\sum_{\class{dm-yellow}{n}=0}^{\infty} \dfrac{(-1)^{\class{dm-yellow}{n}}}{(2\class{dm-yellow}{n}+1)^{\class{dm-magenta}{s}}}}\;\right\vert\;\class{dm-magenta}{s}=2$
+  formula: $\href{https://fr.wikipedia.org/wiki/Constante_de_Catalan}{\mathrm G} := \left.\href{https://de.wikipedia.org/wiki/Dirichletsche_Betafunktion}{\displaystyle\sum_{\class{dm-magenta}{n}=0}^{\infty} \dfrac{(-1)^{\class{dm-magenta}{n}}}{(2\class{dm-magenta}{n}+1)^{\class{dm-yellow}{s}}}}\;\right\vert\;\class{dm-yellow}{s}=2$
   notes: ✅
 
 - name: magic_angle
   oeis: https://oeis.org/A195696
   eponyms: []
-  formula: $\begin{aligned}\href{https://fr.wikipedia.org/wiki/Angle_magique}{\mathrm {\theta_m}} &:= ι\class{dm-yellow}{\theta} \in [0, \tfrac{\mathrm \tau}{4}) \mid \href{https://fr.wikipedia.org/wiki/Polyn%C3%B4me_de_Legendre}{P}_2(\cos \class{dm-yellow}{\theta}) = 0 \\ &\ = \operatorname{atan} \sqrt 2\end{aligned}$
+  formula: $\begin{aligned}\href{https://fr.wikipedia.org/wiki/Angle_magique}{\mathrm {\theta_m}} &:= ι\class{dm-magenta}{\theta} \in [0, \tfrac{\mathrm \tau}{4}) \mid \href{https://fr.wikipedia.org/wiki/Polyn%C3%B4me_de_Legendre}{P}_2(\cos \class{dm-magenta}{\theta}) = 0 \\ &\ = \operatorname{atan} \sqrt 2\end{aligned}$
   notes: ambiguous name?
 
 - name: hermite_2
@@ -171,7 +231,7 @@
     - name: Charles Hermite
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Charles_Hermite
-  formula: $\mathrm{\gamma}_2 = \href{https://fr.wikipedia.org/wiki/Constante_d%27Hermite}{\mathrm{\gamma}_{\class{dm-yellow}{n}}}\vert_{\class{dm-yellow}{n}=2} = \dfrac {2}{\sqrt{3}}$
+  formula: $\mathrm{\gamma}_2 = \href{https://fr.wikipedia.org/wiki/Constante_d%27Hermite}{\mathrm{\gamma}_{\class{dm-magenta}{n}}}\vert_{\class{dm-magenta}{n}=2} = \dfrac {2}{\sqrt{3}}$
   notes: parameterized name?
 
 - name: salem
@@ -180,7 +240,7 @@
     - name: Ραφαέλ Σαλέμ
       flags: [🇬🇷]
       link: https://el.wikipedia.org/wiki/%CE%A1%CE%B1%CF%86%CE%B1%CE%AD%CE%BB_%CE%A3%CE%B1%CE%BB%CE%AD%CE%BC
-  formula: $\begin{aligned}&\href{https://en.wikipedia.org/wiki/Salem_number}{\mathrm \sigma_{10}} := \max \class{dm-yellow}{x} \in \mathbb R \mid \\ & \href{https://en.wikipedia.org/wiki/Lehmer%27s_conjecture}{\begin{gathered}\class{dm-yellow}{x}^{10} + \class{dm-yellow}{x}^9 - \class{dm-yellow}{x}^7 - \class{dm-yellow}{x}^6 - \class{dm-yellow}{x}^5 \\ - \class{dm-yellow}{x}^4 - \class{dm-yellow}{x}^3 + \class{dm-yellow}{x} + 1 = 0\end{gathered}}\end{aligned}$
+  formula: $\begin{aligned}&\href{https://en.wikipedia.org/wiki/Salem_number}{\mathrm \sigma_{10}} := \max \class{dm-magenta}{x} \in \mathbb R \mid \\ & \href{https://en.wikipedia.org/wiki/Lehmer%27s_conjecture}{\begin{gathered}\class{dm-magenta}{x}^{10} + \class{dm-magenta}{x}^9 - \class{dm-magenta}{x}^7 - \class{dm-magenta}{x}^6 - \class{dm-magenta}{x}^5 \\ - \class{dm-magenta}{x}^4 - \class{dm-magenta}{x}^3 + \class{dm-magenta}{x} + 1 = 0\end{gathered}}\end{aligned}$
   notes: 
 
 - name: apery
@@ -189,7 +249,7 @@
     - name: Roger Apéry
       flags: [🇫🇷]
       link: https://en.wikipedia.org/wiki/Roger_Ap%C3%A9ry
-  formula: $\href{https://fr.wikipedia.org/wiki/Constante_d%27Ap%C3%A9ry}{\operatorname{ζ}(3)} = \left.\href{https://de.wikipedia.org/wiki/Riemannsche_Zeta-Funktion}{\displaystyle\sum_{\class{dm-magenta}{n}=1}^\infty \dfrac1{\class{dm-magenta}{n}^{\class{dm-yellow}{s}}}} \;\right\vert\; \class{dm-yellow}{s} = 3$
+  formula: $\href{https://fr.wikipedia.org/wiki/Constante_d%27Ap%C3%A9ry}{\operatorname{ζ}(3)} = \left.\href{https://de.wikipedia.org/wiki/Riemannsche_Zeta-Funktion}{\displaystyle\sum_{\class{dm-yellow}{n}=1}^\infty \dfrac1{\class{dm-yellow}{n}^{\class{dm-magenta}{s}}}} \;\right\vert\; \class{dm-magenta}{s} = 3$
   notes: why not zeta_2?
 
 - name: delian
@@ -198,7 +258,7 @@
     - name: Δῆλος
       flags: [🇬🇷]
       link: https://el.wikipedia.org/wiki/%CE%94%CE%AE%CE%BB%CE%BF%CF%82
-  formula: $\href{https://el.wikipedia.org/wiki/%CE%94%CE%B9%CF%80%CE%BB%CE%B1%CF%83%CE%B9%CE%B1%CF%83%CE%BC%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%BA%CF%8D%CE%B2%CE%BF%CF%85}{\sqrt[3]{2}} = ι\class{dm-yellow}{x} \in \mathbb R \mid \class{dm-yellow}{x} \cdot \class{dm-yellow}{x} \cdot \class{dm-yellow}{x} = 2$
+  formula: $\href{https://el.wikipedia.org/wiki/%CE%94%CE%B9%CF%80%CE%BB%CE%B1%CF%83%CE%B9%CE%B1%CF%83%CE%BC%CF%8C%CF%82_%CF%84%CE%BF%CF%85_%CE%BA%CF%8D%CE%B2%CE%BF%CF%85}{\sqrt[3]{2}} = ι\class{dm-magenta}{x} \in \mathbb R \mid \class{dm-magenta}{x} \cdot \class{dm-magenta}{x} \cdot \class{dm-magenta}{x} = 2$
   notes: why not cbrt_2?
 
 - name: glaisher_kinkelin
@@ -213,26 +273,26 @@
   #formula: $\href{https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant}{\mathrm A} := \displaystyle\lim_{n \to \infty} \dfrac{\href{https://en.wikipedia.org/wiki/Hyperfactorial}{ \prod_{i=1}^n i^i}}{n ^ {\tfrac{6n^2 + 6n + 1}{12}} \mathrm e ^ {\tfrac{-n^2}{4}}}$
   #formula: $\href{https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant}{\mathrm A} := \displaystyle\lim_{n \to \infty} \dfrac{\href{https://en.wikipedia.org/wiki/Hyperfactorial}{ \prod_{i=1}^n i^i}}{n ^ {\tfrac{n^2 + n + \substack{\scriptscriptstyle 1\ \\[-9.75ex] \diagup \\[-9ex]\ {\scriptscriptstyle 6}}}{2}} \mathrm e ^ {\tfrac{-n^2}{4}}}$
   #formula: $\href{https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant}{\mathrm A} := \displaystyle\lim_{n \to \infty} \dfrac{\href{https://en.wikipedia.org/wiki/Hyperfactorial}{ \prod_{i=1}^n i^i}}{n ^ {\tfrac{n^2}{2} + \tfrac{n}{2} + \tfrac{1}{12}} \mathrm e ^ {-\tfrac{n^2}{4}}}$
-  formula: $\href{https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant}{\mathrm A} := \displaystyle\lim_{\class{dm-yellow}{n} \to \infty} \dfrac{\href{https://en.wikipedia.org/wiki/Hyperfactorial}{ \prod_{\class{dm-magenta}{i}=1}^{\class{dm-yellow}{n}} \class{dm-magenta}{i}^{\class{dm-magenta}{i}}}}{\class{dm-yellow}{n} ^ {\tfrac{\class{dm-yellow}{n}^2}{2} + \tfrac{\class{dm-yellow}{n}}{2} + \tfrac{1}{12}} \mathrm e ^ {-\tfrac{\class{dm-yellow}{n}^2}{4}}}$
+  formula: $\href{https://en.wikipedia.org/wiki/Glaisher%E2%80%93Kinkelin_constant}{\mathrm A} := \displaystyle\lim_{\class{dm-magenta}{n} \to \infty} \dfrac{\href{https://en.wikipedia.org/wiki/Hyperfactorial}{ \prod_{\class{dm-yellow}{i}=1}^{\class{dm-magenta}{n}} \class{dm-yellow}{i}^{\class{dm-yellow}{i}}}}{\class{dm-magenta}{n} ^ {\tfrac{\class{dm-magenta}{n}^2}{2} + \tfrac{\class{dm-magenta}{n}}{2} + \tfrac{1}{12}} \mathrm e ^ {-\tfrac{\class{dm-magenta}{n}^2}{4}}}$
   notes: ✅
 
 - name: sophomore_minus
   oeis: https://oeis.org/A073009
   eponyms: []
   #formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\begin{alignedat}{2} &= \int\nolimits_0^1 &&\dfrac{\mathrm dx}{x^x} \\ &= \sum\limits_{n=1}^{\infty} &&\dfrac{1}{n^n}\end{alignedat}}$
-  formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\displaystyle\int\nolimits_0^1 \dfrac{\mathrm d\class{dm-yellow}{x}}{\class{dm-yellow}{x}^{\class{dm-yellow}{x}}} = \sum\limits_{\class{dm-magenta}{n}=1}^{\infty} \dfrac{1}{\class{dm-magenta}{n}^{\class{dm-magenta}{n}}}}$
+  formula: $\href{https://de.wikipedia.org/wiki/Traum_der_Sophomores}{\displaystyle\int\nolimits_0^1 \dfrac{\mathrm d\class{dm-magenta}{x}}{\class{dm-magenta}{x}^{\class{dm-magenta}{x}}} = \sum\limits_{\class{dm-yellow}{n}=1}^{\infty} \dfrac{1}{\class{dm-yellow}{n}^{\class{dm-yellow}{n}}}}$
   notes: names never settled so im winging some
 
 - name: plastic
   oeis: https://oeis.org/A060006
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Plastic_ratio}{\mathrm ρ} := ι\class{dm-yellow}{x} \in \mathbb R \mid \class{dm-yellow}{x}^3 = \class{dm-yellow}{x} + 1$
+  formula: $\href{https://en.wikipedia.org/wiki/Plastic_ratio}{\mathrm ρ} := ι\class{dm-magenta}{x} \in \mathbb R \mid \class{dm-magenta}{x}^3 = \class{dm-magenta}{x} + 1$
   notes: ✅
 
 - name: totient_summatory
   oeis: 
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Totient_summatory_function}{\displaystyle\prod_{\class{dm-yellow}{p} \in \mathbb P} \left( 1 + \dfrac{1}{\class{dm-yellow}{p}^2(\class{dm-yellow}{p}-1)} \right)}$
+  formula: $\href{https://en.wikipedia.org/wiki/Totient_summatory_function}{\displaystyle\prod_{\class{dm-magenta}{p} \in \mathbb P} \left( 1 + \dfrac{1}{\class{dm-magenta}{p}^2(\class{dm-magenta}{p}-1)} \right)}$
   notes: probably a bad name, if we'll have the totient_summatory function later (unlikely, but hypothetically?)
 
 - name: pythagoras
@@ -241,7 +301,7 @@
     - name: Πυθαγόρας
       flags: [🇬🇷]
       link: https://en.wikipedia.org/wiki/Pythagoras
-  formula: $\href{https://en.wikipedia.org/wiki/Square_root_of_2}{\sqrt{2}} = ι\class{dm-yellow}{x} \in \mathbb R^+ \mid \class{dm-yellow}{x} \cdot \class{dm-yellow}{x} = 2$
+  formula: $\href{https://en.wikipedia.org/wiki/Square_root_of_2}{\sqrt{2}} = ι\class{dm-magenta}{x} \in \mathbb R^+ \mid \class{dm-magenta}{x} \cdot \class{dm-magenta}{x} = 2$
   notes: controversial name
 
 - name: ramanujan_soldner
@@ -253,13 +313,13 @@
     - name: Johann Georg von Soldner
       flags: [🇩🇪]
       link: https://de.wikipedia.org/wiki/Johann_Georg_von_Soldner
-  formula: $\href{https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Soldner_constant}{\mathrm μ} := ι\class{dm-yellow}{x} \in \mathbb R^+ \;\left\vert\; \href{https://en.wikipedia.org/wiki/Logarithmic_integral_function}{\displaystyle\int_0^{\class{dm-yellow}{x}} \dfrac{\mathrm d\class{dm-magenta}{t}}{\ln \class{dm-magenta}{t}}} = 0\right.$
+  formula: $\href{https://en.wikipedia.org/wiki/Ramanujan%E2%80%93Soldner_constant}{\mathrm μ} := ι\class{dm-magenta}{x} \in \mathbb R^+ \;\left\vert\; \href{https://en.wikipedia.org/wiki/Logarithmic_integral_function}{\displaystyle\int_0^{\class{dm-magenta}{x}} \dfrac{\mathrm d\class{dm-yellow}{t}}{\ln \class{dm-yellow}{t}}} = 0\right.$
   notes: controversial name
 
 - name: supergolden
   oeis: https://oeis.org/A092526
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Supergolden_ratio}{\mathrm ψ} := ι\class{dm-yellow}{x} ∈ ℝ \mid \class{dm-yellow}{x}^3 = \class{dm-yellow}{x}^2 + 1$
+  formula: $\href{https://en.wikipedia.org/wiki/Supergolden_ratio}{\mathrm ψ} := ι\class{dm-magenta}{x} ∈ ℝ \mid \class{dm-magenta}{x}^3 = \class{dm-magenta}{x}^2 + 1$
   notes: ✅
 
 - name: lochs_porter
@@ -283,13 +343,13 @@
     - name: Peter Benjamin Borwein
       flags: [🇨🇦]
       link: https://en.wikipedia.org/wiki/Peter_Borwein
-  formula: $\href{https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Borwein_constant}{\mathrm E} := \displaystyle\sum_{\class{dm-yellow}{n}=1}^{\infty} \dfrac {1}{\href{https://mathworld.wolfram.com/MersenneNumber.html}{2^{\class{dm-yellow}{n}} - 1}}$
+  formula: $\href{https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Borwein_constant}{\mathrm E} := \displaystyle\sum_{\class{dm-magenta}{n}=1}^{\infty} \dfrac {1}{\href{https://mathworld.wolfram.com/MersenneNumber.html}{2^{\class{dm-magenta}{n}} - 1}}$
   notes: ✅
 
 - name: golden_ratio
   oeis: https://oeis.org/A001622
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Golden_ratio}{\mathrm φ} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-yellow}{n} + \sqrt{\class{dm-yellow}{n}^2+4}}{2}} \;\right\vert\; \class{dm-yellow}{n} = 1$
+  formula: $\href{https://en.wikipedia.org/wiki/Golden_ratio}{\mathrm φ} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-magenta}{n} + \sqrt{\class{dm-magenta}{n}^2+4}}{2}} \;\right\vert\; \class{dm-magenta}{n} = 1$
   notes: hmm.. why not metallic_1?
 
 - name: basel
@@ -298,7 +358,7 @@
     - name: Basel
       flags: [🇨🇭]
       link: https://als.wikipedia.org/wiki/Basel
-  formula: $\href{https://als.wikipedia.org/wiki/Basler_Problem}{\operatorname{ζ}(2)} = \left.\href{https://de.wikipedia.org/wiki/Riemannsche_Zeta-Funktion}{\displaystyle\sum_{\class{dm-magenta}{n}=1}^{\infty} \dfrac{1}{\class{dm-magenta}{n}^{\class{dm-yellow}{s}}}} \;\right\vert\; \class{dm-yellow}{s} = 2$
+  formula: $\href{https://als.wikipedia.org/wiki/Basler_Problem}{\operatorname{ζ}(2)} = \left.\href{https://de.wikipedia.org/wiki/Riemannsche_Zeta-Funktion}{\displaystyle\sum_{\class{dm-yellow}{n}=1}^{\infty} \dfrac{1}{\class{dm-yellow}{n}^{\class{dm-magenta}{s}}}} \;\right\vert\; \class{dm-magenta}{s} = 2$
   notes: ✅
 
 - name: niven
@@ -307,7 +367,7 @@
     - name: Ivan Morton Niven
       flags: [🇨🇦, 🇺🇸]
       link: https://en.wikipedia.org/wiki/Ivan_M._Niven
-  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/Niven's_constant}{\mathrm C} &:= \lim_{\class{dm-yellow}{n} \to \infty} \dfrac{1}{\class{dm-yellow}{n}} \displaystyle\sum_{\class{dm-magenta}{m}=1}^{\class{dm-yellow}{n}} \operatorname{H}(\class{dm-magenta}{m}) \\ &\ = 1 + \displaystyle\sum_{\class{dm-cyan}{j}=2}^{\infty} \left( 1 - \dfrac{1}{\href{https://en.wikipedia.org/wiki/Riemann_zeta_function}{\operatorname{\zeta}}(\class{dm-cyan}{j})} \right) \end{aligned}$
+  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/Niven's_constant}{\mathrm C} &:= \lim_{\class{dm-magenta}{n} \to \infty} \dfrac{1}{\class{dm-magenta}{n}} \displaystyle\sum_{\class{dm-yellow}{m}=1}^{\class{dm-magenta}{n}} \operatorname{H}(\class{dm-yellow}{m}) \\ &\ = 1 + \displaystyle\sum_{\class{dm-cyan}{j}=2}^{\infty} \left( 1 - \dfrac{1}{\href{https://en.wikipedia.org/wiki/Riemann_zeta_function}{\operatorname{\zeta}}(\class{dm-cyan}{j})} \right) \end{aligned}$
   notes: 
 
 - name: theodorus
@@ -316,13 +376,13 @@
     - name: Θεόδωρος
       flags: [🇬🇷]
       link: https://el.wikipedia.org/wiki/%CE%98%CE%B5%CF%8C%CE%B4%CF%89%CF%81%CE%BF%CF%82_%CE%BF_%CE%9A%CF%85%CF%81%CE%B7%CE%BD%CE%B1%CE%AF%CE%BF%CF%82
-  formula: $\href{https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%84%CF%81%CE%B1%CE%B3%CF%89%CE%BD%CE%B9%CE%BA%CE%AE_%CF%81%CE%AF%CE%B6%CE%B1_%CF%84%CE%BF%CF%85_3}{\sqrt{3}} = ι\class{dm-yellow}{x} \in \mathbb R^+ \mid \class{dm-yellow}{x} \cdot \class{dm-yellow}{x} = 3$
+  formula: $\href{https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%84%CF%81%CE%B1%CE%B3%CF%89%CE%BD%CE%B9%CE%BA%CE%AE_%CF%81%CE%AF%CE%B6%CE%B1_%CF%84%CE%BF%CF%85_3}{\sqrt{3}} = ι\class{dm-magenta}{x} \in \mathbb R^+ \mid \class{dm-magenta}{x} \cdot \class{dm-magenta}{x} = 3$
   notes: why not sqrt_3?
 
 - name: tribonacci
   oeis: https://oeis.org/A058265
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Tribonacci_ratio}{\mathrm \tau} := \dfrac{\class{dm-yellow}{a}+\class{dm-magenta}{b}+\class{dm-cyan}{c}}{\class{dm-yellow}{a}} = \dfrac{\class{dm-yellow}{a}}{\class{dm-magenta}{b}} = \dfrac{\class{dm-magenta}{b}}{\class{dm-cyan}{c}}$
+  formula: $\href{https://en.wikipedia.org/wiki/Tribonacci_ratio}{\mathrm \tau} := \dfrac{\class{dm-magenta}{a}+\class{dm-yellow}{b}+\class{dm-cyan}{c}}{\class{dm-magenta}{a}} = \dfrac{\class{dm-magenta}{a}}{\class{dm-yellow}{b}} = \dfrac{\class{dm-yellow}{b}}{\class{dm-cyan}{c}}$
   notes: 
 
 - name: connective
@@ -337,7 +397,7 @@
     - name: John Wallis
       flags: [🏴󠁧󠁢󠁥󠁮󠁧󠁿]
       link: https://en.wikipedia.org/wiki/John_Wallis
-  formula: $\href{https://mathworld.wolfram.com/WallissConstant.html}{\mathrm W} := ι\class{dm-yellow}{x} ∈ ℝ \mid \class{dm-yellow}{x}^3 = 2\class{dm-yellow}{x} + 5$
+  formula: $\href{https://mathworld.wolfram.com/WallissConstant.html}{\mathrm W} := ι\class{dm-magenta}{x} ∈ ℝ \mid \class{dm-magenta}{x}^3 = 2\class{dm-magenta}{x} + 5$
   notes: ✅
 
 - name: parabolic
@@ -349,13 +409,13 @@
 - name: golden_angle
   oeis: https://oeis.org/A131988
   eponyms: []
-  formula: $\begin{aligned}&\left.\href{https://en.wikipedia.org/wiki/Golden_angle}{\dfrac{\class{dm-cyan}{b}}{\class{dm-yellow}{a+b}} \mathrm \tau} \;\middle\vert\; \dfrac{\href{https://en.wikipedia.org/wiki/Circumference}{\class{dm-yellow}{a + b}}}{\class{dm-magenta}{a}} = \dfrac{\class{dm-magenta}{a}}{\class{dm-cyan}{b}} \right. \\ &= \dfrac{1}{\href{https://en.wikipedia.org/wiki/Golden_ratio}{\mathrm{\varphi}}^2}\href{https://en.wikipedia.org/wiki/Tau_(mathematics)}{\mathrm{\tau}}\end{aligned}$
+  formula: $\begin{aligned}&\left.\href{https://en.wikipedia.org/wiki/Golden_angle}{\dfrac{\class{dm-cyan}{b}}{\class{dm-magenta}{a+b}} \mathrm \tau} \;\middle\vert\; \dfrac{\href{https://en.wikipedia.org/wiki/Circumference}{\class{dm-magenta}{a + b}}}{\class{dm-yellow}{a}} = \dfrac{\class{dm-yellow}{a}}{\class{dm-cyan}{b}} \right. \\ &= \dfrac{1}{\href{https://en.wikipedia.org/wiki/Golden_ratio}{\mathrm{\varphi}}^2}\href{https://en.wikipedia.org/wiki/Tau_(mathematics)}{\mathrm{\tau}}\end{aligned}$
   notes: 
 
 - name: silver_ratio
   oeis: https://oeis.org/A014176
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Silver_ratio}{\mathrm σ} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-yellow}{n} + \sqrt{\class{dm-yellow}{n}^2+4}}{2}}\;\right\vert\; \class{dm-yellow}{n} = 2$
+  formula: $\href{https://en.wikipedia.org/wiki/Silver_ratio}{\mathrm σ} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-magenta}{n} + \sqrt{\class{dm-magenta}{n}^2+4}}{2}}\;\right\vert\; \class{dm-magenta}{n} = 2$
   notes: why not metallic_2?
 
 - name: feigenbaum_alpha
@@ -374,8 +434,8 @@
     - name: Wacław Franciszek Sierpiński
       flags: [🇵🇱]
       link: https://pl.wikipedia.org/wiki/Wac%C5%82aw_Sierpi%C5%84ski
-  formula: $\href{https://pl.wikipedia.org/wiki/Sta%C5%82a_Sierpi%C5%84skiego}{K} := \lim_{\class{dm-yellow}{n} \to \infty} \left( \displaystyle\sum_{\class{dm-magenta}{k}=1}^{\class{dm-yellow}{n}} \dfrac{\href{https://en.wikipedia.org/wiki/Sum_of_squares_function#k_=_2}{\operatorname{r_2}(\class{dm-magenta}{k})}}{\class{dm-magenta}{k}} - \mathrm\pi \ln \class{dm-yellow}{n} \right)$
-  notes
+  formula: $\href{https://pl.wikipedia.org/wiki/Sta%C5%82a_Sierpi%C5%84skiego}{K} := \lim_{\class{dm-magenta}{n} \to \infty} \left( \displaystyle\sum_{\class{dm-yellow}{k}=1}^{\class{dm-magenta}{n}} \dfrac{\href{https://en.wikipedia.org/wiki/Sum_of_squares_function#k_=_2}{\operatorname{r_2}(\class{dm-yellow}{k})}}{\class{dm-yellow}{k}} - \mathrm\pi \ln \class{dm-magenta}{n} \right)$
+  notes:
 
 - name: lemniscate
   oeis: https://oeis.org/A062539
@@ -403,7 +463,7 @@
     - name: Алекса́ндр Я́ковлевич Хи́нчи
       flags: [🇷🇺]
       link: https://en.wikipedia.org/wiki/Aleksandr_Khinchin
-  formula: $\href{https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%A5%D0%B8%D0%BD%D1%87%D0%B8%D0%BD%D0%B0}{\mathrm K_0} := \displaystyle\prod_{\class{dm-yellow}{r}=1}^{\infty} \left(1 + \dfrac 1 {\class{dm-yellow}{r}(\class{dm-yellow}{r} + 2)}\right) ^{log_2 \class{dm-yellow}{r}}$
+  formula: $\href{https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%BD%D0%B0%D1%8F_%D0%A5%D0%B8%D0%BD%D1%87%D0%B8%D0%BD%D0%B0}{\mathrm K_0} := \displaystyle\prod_{\class{dm-magenta}{r}=1}^{\infty} \left(1 + \dfrac 1 {\class{dm-magenta}{r}(\class{dm-magenta}{r} + 2)}\right) ^{log_2 \class{dm-magenta}{r}}$
   notes: ✅ (i guess?)
 
 - name: euler_bernoulli
@@ -415,7 +475,7 @@
     - name: Jakob Bernoulli
       flags: [🇨🇭]
       link: https://als.wikipedia.org/wiki/Jakob_Bernoulli
-  formula: $\href{https://de.wikipedia.org/wiki/Eulersche_Zahl}{\mathrm e} := \displaystyle\lim_{\class{dm-yellow}{n} \to \infty}\href{https://de.wikipedia.org/wiki/Zinseszins}{\left(1 + \dfrac{1}{\class{dm-yellow}{n}}\right)^{\class{dm-yellow}{n}}}$
+  formula: $\href{https://de.wikipedia.org/wiki/Eulersche_Zahl}{\mathrm e} := \displaystyle\lim_{\class{dm-magenta}{n} \to \infty}\href{https://de.wikipedia.org/wiki/Zinseszins}{\left(1 + \dfrac{1}{\class{dm-magenta}{n}}\right)^{\class{dm-magenta}{n}}}$
   notes: controversial name
 
 - name: archimedes
@@ -436,13 +496,13 @@
     - name: Paul Pierre Lévy
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Paul_L%C3%A9vy_(math%C3%A9maticien)
-  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/L%C3%A9vy's_constant}{\mathrm{e^\beta}} &:= \lim_{\class{dm-yellow}{n} \to \infty} q_{\class{dm-yellow}{n}}^{/\class{dm-yellow}{n}} \\ &\ = e ^ {\mathrm \pi^2 / (12 \ln 2)}\end{aligned}$
+  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/L%C3%A9vy's_constant}{\mathrm{e^\beta}} &:= \lim_{\class{dm-magenta}{n} \to \infty} q_{\class{dm-magenta}{n}}^{/\class{dm-magenta}{n}} \\ &\ = e ^ {\mathrm \pi^2 / (12 \ln 2)}\end{aligned}$
   notes: people take the non-exp version but that drops the meaning
 
 - name: bronze_ratio
   oeis: https://oeis.org/A098316
   eponyms: []
-  formula: $\href{https://en.wikipedia.org/wiki/Metallic_mean}{\mathrm S_3} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-yellow}{n} + \sqrt{\class{dm-yellow}{n}^2+4}}{2}} \;\right\vert\; \class{dm-yellow}{n} = 3$
+  formula: $\href{https://en.wikipedia.org/wiki/Metallic_mean}{\mathrm S_3} := \left.\href{https://en.wikipedia.org/wiki/Metallic_mean}{\dfrac{\class{dm-magenta}{n} + \sqrt{\class{dm-magenta}{n}^2+4}}{2}} \;\right\vert\; \class{dm-magenta}{n} = 3$
   notes: why not metallic_3?
 
 - name: van_der_pauw
