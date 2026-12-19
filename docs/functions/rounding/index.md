@@ -17,20 +17,20 @@ thus we can classify quantizations based on their equivalence classes and their 
 
 | name | equivalence classes | representative element |
 | - | - | - |
-| floor         | {…, [-1, 0), [0, +1), [+1, 2), …} | {…, -1, 0, +1, …} |
-| ceil          | {…, (-2, -1], (-1, 0], (0, +1], …} | {…, -1, 0, +1, …} |
-| trunc         | {…, \[-1,  0), {0}, (0, +1\], …} | {…, -1, 0, +1, …} | 
-| away          | {…, (-2, -1], (-1, +1), [+1, +2), …} | {…, -1, 0, +1, …} | 
-| even          | {…, {-1}, (-1, +1), {+1}, …} | {…, -1, 0, +1, …} | 
-| odd           | {…, (-2, 0), {0}, (0, +2), …} | {…, -1, 0, +1, …} | 
-| nearest_floor | {…, (-1.5, -0.5], (-0.5, +0.5], (+0.5, +1.5], …} | {…, -1, 0, +1, …} |
-| nearest_ceil  | {…, [-1.5, -0.5), [-0.5, +0.5), [+0.5, +1.5), …} | {…, -1, 0, +1, …} |
-| nearest_trunc | {…, \[-1.5, -0.5), \[-0.5, +0.5\], (+0.5, +1.5], …} | {…, -1, 0, +1, …} |
-| nearest_away  | {…, (-1.5, -0.5], (-0.5, +0.5), [+0.5, +1.5), …} | {…, -1, 0, +1, …} |
-| nearest_even  | {…, (-1.5, -0.5), \[-0.5, +0.5], (+0.5, +1.5), …} | {…, -1, 0, +1, …} |
-| nearest_odd   | {…, \[-1.5, -0.5], (-0.5, +0.5), \[+0.5, +1.5], …} | {…, -1, 0, +1, …} |
+| round_to_negative   | {…, [-1, 0), [0, +1), [+1, 2), …} | {…, -1, 0, +1, …} |
+| round_to_positive   | {…, (-2, -1], (-1, 0], (0, +1], …} | {…, -1, 0, +1, …} |
+| round_to_zero       | {…, \[-1,  0), {0}, (0, +1\], …} | {…, -1, 0, +1, …} | 
+| round_to_infinity   | {…, (-2, -1], (-1, +1), [+1, +2), …} | {…, -1, 0, +1, …} | 
+| round_to_even       | {…, {-1}, (-1, +1), {+1}, …} | {…, -1, 0, +1, …} | 
+| round_to_odd        | {…, (-2, 0), {0}, (0, +2), …} | {…, -1, 0, +1, …} | 
+| round_ties_negative | {…, (-1.5, -0.5], (-0.5, +0.5], (+0.5, +1.5], …} | {…, -1, 0, +1, …} |
+| round_ties_positive | {…, [-1.5, -0.5), [-0.5, +0.5), [+0.5, +1.5), …} | {…, -1, 0, +1, …} |
+| round_ties_zero     | {…, \[-1.5, -0.5), \[-0.5, +0.5\], (+0.5, +1.5], …} | {…, -1, 0, +1, …} |
+| round_ties_infinity | {…, (-1.5, -0.5], (-0.5, +0.5), [+0.5, +1.5), …} | {…, -1, 0, +1, …} |
+| round_ties_even     | {…, (-1.5, -0.5), \[-0.5, +0.5], (+0.5, +1.5), …} | {…, -1, 0, +1, …} |
+| round_ties_odd      | {…, \[-1.5, -0.5], (-0.5, +0.5), \[+0.5, +1.5], …} | {…, -1, 0, +1, …} |
 
-![neat thing i made!](diagrams/daamath-quantize.drawio.svg)
+<!--![neat thing i made!](diagrams/daamath-quantize.drawio.svg)-->
 
 these functions that map real numbers to integers all have one thing in common: how they round ties like …, -1.5, -0.5, +0.5, +1.5, …  
 we can take advantage of this and describe them by a sequence of bits. the bits describe how they round ties.
