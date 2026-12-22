@@ -137,7 +137,7 @@ search    = {}
 #include-markdown = {}
 #awesome-nav = {}
 social    = {}
-optimize  = {}
+#optimize  = {}
 
 # YOU NEED TO ENABLE SUPERFENCES FOR THIS TO WORK
 # found that out the hard way D:<
