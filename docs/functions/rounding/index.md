@@ -1,6 +1,21 @@
 # rounding
 
-a special case of quantization:
+we have 12 idempotent projections defined on any totally-ordered set that has the necessary structure:
+
+| name | [total order](https://en.wikipedia.org/wiki/Total_order) | [distance function](https://en.wikipedia.org/wiki/Metric_space) | zero element | 2-[colouring](https://en.wikipedia.org/wiki/Graph_coloring) | explanation |
+| - | - | - | - | - | - |
+| `round_to_negative`   | 🌸 |    |    |    | return the greatest element smaller than or equal to the value
+| `round_to_positive`   | 🌸 |    |    |    | return the smallest element greater than or equal to the value
+| `round_to_zero`       | 🌸 |    | 🌸 |    | `round_to_negative` if value > zero, `round_to_positive` if value < zero, else zero
+| `round_to_infinity`   | 🌸 |    | 🌸 |    | `round_to_negative` if value < zero, `round_to_positive` if value > zero, else zero
+| `round_to_even`       | 🌸 |    |    | 🌸 | of the inf and sup, return whichever is even
+| `round_to_odd`        | 🌸 |    |    | 🌸 | of the inf and sup, return whichever is odd
+| `round_ties_negative` | 🌸 | 🌸 |    |    | return the nearest element; if two elements are equally near, use `round_to_negative`
+| `round_ties_positive` | 🌸 | 🌸 |    |    | return the nearest element; if two elements are equally near, use `round_to_positive`
+| `round_ties_zero`     | 🌸 | 🌸 | 🌸 |    | return the nearest element; if two elements are equally near, use `round_to_zero`
+| `round_ties_infinity` | 🌸 | 🌸 | 🌸 |    | return the nearest element; if two elements are equally near, use `round_to_infinity`
+| `round_ties_even`     | 🌸 | 🌸 |    | 🌸 | return the nearest element; if two elements are equally near, use `round_to_even`
+| `round_ties_odd`      | 🌸 | 🌸 |    | 🌸 | return the nearest element; if two elements are equally near, use `round_to_odd`
 
 # quantization
 

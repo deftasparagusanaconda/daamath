@@ -19,16 +19,18 @@ the hyperoperation tower starts from the successor function:
 | - | - | - |
 | 0 | [succ](#succ)(a) | [pred](#pred)(b) |
 -->
-we organize the most common arithmetic operators in order of increasing [hyperoperation](https://en.wikipedia.org/wiki/Hyperoperation) order:
+we organize the most common arithmetic operators in [hyperoperation](https://en.wikipedia.org/wiki/Hyperoperation) order:
 
 | solve for c | solve for b | solve for a | solve for b or a |
 | - | - | - | - |
 | <code>[ add](add)(a, b)</code> = [$a+b$](https://en.wikipedia.org/wiki/Addition) | <code>[lsub](lsub)(c, a)</code> | <code>[rsub](rsub)(c, b)</code> | b: <code>[sub](sub)(c, a)</code> = [$c-a$](https://en.wikipedia.org/wiki/Subtraction) <br> a: <code>[sub](sub)(c, b)</code> = [$c-b$](https://en.wikipedia.org/wiki/Subtraction) |
-| <code>[ mul](mul)(a, b)</code> = [$a b$](https://en.wikipedia.org/wiki/Multiplication) | <code>[ldiv](ldiv)(c, a)</code> = [$a \backslash c$](https://en.wikipedia.org/wiki/Division_(mathematics)#Left_and_right_division) | <code>[rdiv](rdiv)(c, b)</code> = [$c/b$](https://en.wikipedia.org/wiki/Division_(mathematics)#Left_and_right_division) | b: <code>[div](div)(c, a)</code> = [$\tfrac ca$](\href{https://en.wikipedia.org/wiki/Division_(mathematics)) <br> a: <code>[div](div)(c, b)</code> = [$\tfrac cb$](https://en.wikipedia.org/wiki/Division_(mathematics)) |
+| <code>[ mul](mul)(a, b)</code> = [$a \cdot b$](https://en.wikipedia.org/wiki/Multiplication) | <code>[ldiv](ldiv)(c, a)</code> = [$a \backslash c$](https://en.wikipedia.org/wiki/Division_(mathematics)#Left_and_right_division) | <code>[rdiv](rdiv)(c, b)</code> = [$c/b$](https://en.wikipedia.org/wiki/Division_(mathematics)#Left_and_right_division) | b: <code>[div](div)(c, a)</code> = [$\tfrac ca$](\href{https://en.wikipedia.org/wiki/Division_(mathematics)) <br> a: <code>[div](div)(c, b)</code> = [$\tfrac cb$](https://en.wikipedia.org/wiki/Division_(mathematics)) |
 | <code>[ pow](pow)(a, b)</code> = [$a^b$](https://en.wikipedia.org/wiki/Exponentiation) | <code>[ log](log)(c, a)</code> = [$\log_a c$](https://en.wikipedia.org/wiki/Logarithm) | <code>[root](root)(c, b)</code> = [$\sqrt[b]{c}$](https://en.wikipedia.org/wiki/Nth_root) |  |
 | <code>[spow](spow)(a, b)</code> = [$^ba$](https://en.wikipedia.org/wiki/Tetration) | <code>[slog](slog)(c, a)</code> = [$\operatorname{slog}_a c$](https://en.wikipedia.org/wiki/Tetration#Super-logarithm) | <code>[sroot](sroot)(c, b)</code> = [$\sqrt[b]{c}_s$](https://en.wikipedia.org/wiki/Tetration#Super-root) |  |
 
 note: we do not include [`spow`](spow) [`sroot`](sroot) [`slog`](slog) and other n ≥ 4 because there is no canonical definition yet (especially for non-integers)
+
+these functions are always homogeneous, i.e. the argument types and the return type are all the same
 
 <!--
 c = a + b  add 

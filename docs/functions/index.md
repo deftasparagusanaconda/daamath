@@ -15,6 +15,8 @@ but there are a few differences:
 
 <!--functions never mutate memory, because they are meant to be mathematical functions, and not procedures (in computer science). for example: `succ` should not be pre-incrementation. `pred` should not be pre-decrementation. variadic functions should not mutate the vector they take in as input.-->
 
+in daamath, a function will always return the same output for the same input. if an output is not defined for a given input, an exception is raised (see [exceptions]) 
+
 # algebraic structure
 
 functions are how we give [algebraic structure](https://en.wikipedia.org/wiki/Algebraic_structure) to datatypes. they do not assume structure, they *are* the structure. an example is `gcd`. it returns the [meet](https://en.wikipedia.org/wiki/Join_and_meet) of two elements in the [division lattice](https://en.wikipedia.org/wiki/Division_lattice). `gcd` does not *assume* that uint8 has a division lattice. it *defines* it.
@@ -41,6 +43,10 @@ daamath gives slight importance to the numeric behaviour of IEEE 754 floats, and
 --8<-- "py files/numerics test.py"
 ```
 
+# signature inspection
+
+daamath 1.0 will not require function signature inspection facilities (namely `domain(func): function -> tuple[type]` and `codomain(func): function -> type`) since most PLs dont have that capability. but we should urge PLs to have such facilities for further versions
+
 # rant
 
 note to self: the arithmetic, trigonometry, logic, and interval function sets are done. quantize and variadic are not done. i hate that they are hard to define or grasp. this is tough
@@ -48,3 +54,5 @@ note to self: the arithmetic, trigonometry, logic, and interval function sets ar
 have you tried debugging `log(y/8*(49-1)+1,49)` and wondered 'why is this scaled weirdly?', only to realize after painful eye strain that its not log with base e. there is a second argument giving base=49. 
 
 the problem was that the function changed behaviour depending on arity, and it was hard to read the arity by eye. we should guarantee that a function should always have a certain arity, and that arguments do not change its behaviour radically. for example, we should not overload `atan` as `atan(x)` and `atan(y, x)` = `atan2(y, x)`. as another example, we should not overload `sin` as `sin(x, geometry)` because one argument is changing its behaviour too much.
+
+[exceptions]: exceptions

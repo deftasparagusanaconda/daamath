@@ -5,7 +5,7 @@ daamath is a cross-language math library specification. it is geared for scalar 
 <table>
   <tr>
     <td>
-      <a href=https://github.com/deftasparagusanaconda/daamath-python>python</a>
+      <a href=https://github.com/deftasparagusanaconda/daamath-python>daamath-python</a>
     </td>
     <td>
       <code>python -m pip install daamath</code>
@@ -22,10 +22,12 @@ daamath is a cross-language math library specification. it is geared for scalar 
 # example
 
 ```python
-import daamath as dm
+import daamath
 
-sin = dm.sin.binary64.nearesteven
-pi = dm.archimedes.binary64.nearesteven
+b64 = daamath.ieee754_binary[64]
+
+sin = b64.sin.round_ties_even
+pi = b64.collapse_ties_even(daamath.interval.archimedes_1k)
 
 print(sin(pi))
 # 1.2246467991473532e-16
@@ -46,10 +48,13 @@ print(sin(pi))
 
 # influences
 
-* architecture is based on set theory, universal algebra, type theory
-* IEEE 754 arithmetic
-* conventions were taken from C and Python
-* trig functions are based on DLMF and William Kahan
+* set theory: datatypes as sets, functions as maps
+* abstract algebra: lattices, ordering, 
+* IEEE 754: floating-point datatypes
+* C: `<math.h>`, 
+* Python: `math`, 
+* DLMF: inverse trig functions
+* functional programming: pure functions
 
 # exclusions
 
@@ -62,7 +67,6 @@ print(sin(pi))
 # to do
 
 * ≈ 50 / 100 math constants implemented
-* rename each constant's nearest and residual to nearesteven and residual
 * document datatypes
 * analyze numerically favourable formulae for complex trig functions
 * explore unicode for more interesting characters
@@ -217,3 +221,15 @@ ok rant done
 # rant
 
 my favourite thing about a computer is that its deterministic. it does exactly what you tell it to do. but when the computer starts making assumptions (like the ones that programmers make), it starts behaving unpredictably. thats why everything is so explicit. assumptions break the thing that make computers computer-y. thats also why theres no random module in daamath. its an algorithmic thing, and is also (ideally) deterministic. anyway, ye
+
+# history
+
+this section is for myself. 
+
+2025½–2026 i originally made daamath because when i designed [gapprox](https://github.com/deftasparagusanaconda/gapprox), i needed a math library that had a correctly canonical set of functions, and whose functions are predictable and pure and werent language-dependent. it was surprisingly hard to find a canonical set for everything. it ended up becoming a simple set of about 300 functions. 
+
+2026–2026½ it was originally written in python. then i made it into a language-agnostic spec, and kept implementations separate. around that time, i also tried to make c and java implementations. it was too much at once. i juggled work on the spec and the impl. i learned a LOT of mathematics because of making this library. 
+
+2026½–2027 i focus on the spec, and accumulate a lot of ideas without documenting them yet in spec. i learned more mathematics, but it was more applied than before. there was a lot of librarian work: collecting constants, studying inverse trig functions, reading the official IEEE 754, reading a LOT of wikipedia articles, et cetera. working on the implementation again was very pleasant since the spec answered a lot of architectural questions. 
+
+

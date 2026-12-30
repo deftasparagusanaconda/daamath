@@ -42,7 +42,7 @@
     - name: Marvin Ray Burns
       flags: [🇺🇸]
       link: https://www.marvinrayburns.com/
-  formula: $\href{https://en.wikipedia.org/wiki/MRB_constant}{\displaystyle\limsup_{\class{dm-yellow}{n} \to \infty} \displaystyle\sum_{\class{dm-magenta}{k}=1}^{\class{dm-yellow}{n}} (-1)^{\class{dm-magenta}{k}} \class{dm-magenta}{k}^{/\class{dm-magenta}{k}}}$
+  formula: $\href{https://en.wikipedia.org/wiki/MRB_constant}{\displaystyle\limsup_{\class{dm-yellow}{n} \to \infty} \displaystyle\sum_{\class{dm-magenta}{k}=1}^{\class{dm-yellow}{n}} (-1)^{\class{dm-magenta}{k}} \class{dm-magenta}{k}^{1/\class{dm-magenta}{k}}}$
   notes: 
 
 # - name: reymond_2
@@ -496,8 +496,11 @@
     - name: Paul Pierre Lévy
       flags: [🇫🇷]
       link: https://fr.wikipedia.org/wiki/Paul_L%C3%A9vy_(math%C3%A9maticien)
-  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/L%C3%A9vy's_constant}{\mathrm{e^\beta}} &:= \lim_{\class{dm-magenta}{n} \to \infty} q_{\class{dm-magenta}{n}}^{/\class{dm-magenta}{n}} \\ &\ = e ^ {\mathrm \pi^2 / (12 \ln 2)}\end{aligned}$
+  formula: $\begin{aligned} \href{https://en.wikipedia.org/wiki/L%C3%A9vy's_constant}{\mathrm{e^\beta}} &:= \lim_{\class{dm-magenta}{n} \to \infty} q_{\class{dm-magenta}{n}}^{1/\class{dm-magenta}{n}} \\ &\ = e ^ {\mathrm \pi^2 / (12 \ln 2)}\end{aligned}$
   notes: people take the non-exp version but that drops the meaning
+
+#- name: wilbraham_gibbs
+#  oeis: 
 
 - name: bronze_ratio
   oeis: https://oeis.org/A098316

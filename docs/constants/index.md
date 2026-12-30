@@ -15,7 +15,7 @@ there are a few differences:
 | value is exact | value is approximate |  |
 -->
 
-we have ≈100 constants up to 1,000,000 digits:
+we have ≈100 constants up to 1,000,000 significant decimal digits:
 
 | name | eponyms | formula | decimal | notes |
 | ---- | ------- | ------- | ------- | ----- |

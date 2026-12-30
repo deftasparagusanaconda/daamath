@@ -1,6 +1,6 @@
 # numeric
 
-there are a few functions needed specifically for better numerical performance:
+these are functions included only because they provide numerical advantages (particularly in floating-point formats):
 
 | name | decomposition | notation | common names |
 | - | - | - | - |
@@ -15,6 +15,7 @@ there are a few functions needed specifically for better numerical performance:
 | <code>[fma](fma)(a, b, c)</code> | <code>[add]\([mul]\(a, b), c)</code> | $ab + c$ |
 | <code>[radius](radius)(x, y)</code> |  | $\sqrt{x^2 + y^2}$ | hypot
 | <code>[angle](angle)(x, y)</code> |  |  | atan2
+| <code>sinpi(x, y)</code> |
 
 [add]: ../arithmetic/add
 [sub]: ../arithmetic/sub
