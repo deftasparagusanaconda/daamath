@@ -27,3 +27,6 @@
 .dm-blue    { color: var(--dm-blue); }
 .dm-magenta { color: var(--dm-magenta); }
 .dm-gray    { color: var(--dm-gray); }
+
+.dm-false { color: var(--dm-red) !important; }
+.dm-true    { color: var(--dm-green) !important; }
